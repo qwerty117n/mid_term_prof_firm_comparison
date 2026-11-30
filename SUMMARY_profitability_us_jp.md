@@ -16,6 +16,8 @@
 | 4 | `profitability_price_timing.ipynb` | MSCI World 日米 | 「収益性の値段」とその予測力 |
 | 5 | `profitability_price_timing_topix.ipynb` | TOPIX（全体・大型300） | ノートブック4の確認と、値段と持続性の関係 |
 
+**結論の再現用**：`profitability_conclusion.ipynb` に、このまとめの結論を支える分析（持続性、収益性ファクター、バリューの影響の分解、収益性の値段、値段と持続性の連動、値段の予測力）だけを、MSCI 日米と TOPIX で上から実行できる形にまとめている。
+
 共通の設定は次のとおり。
 
 - 財務データは公表後に使う（3か月のラグ）。
