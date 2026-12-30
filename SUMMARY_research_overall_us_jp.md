@@ -277,6 +277,7 @@ French の3ファクターで、作り方を1つずつ変えて FF3 のアルフ
 
 | ファイル | 中身 |
 |---|---|
+| `profitability_core_us_topix.ipynb` | **結論を支える最低限の分析をまとめたもの**：アルファとバリューの β（French・自前）、リターンの分解、ROE と P/B の結び付き、補足として期間・区切り・業種の確認 |
 | `profitability_metric_alpha_us_topix.ipynb` | 6指標のアルファ（CAPM・FF3）、P/B でそろえた版、分解、高収益・低収益それぞれのリスク（表M8） |
 | `profitability_robustness_us_topix.ipynb` | 頑健化：自前の3ファクターでのアルファ、赤字企業や外れ値を除いた ROE と P/B の結び付き、期間・区切り・業種を変えたアルファ |
 | `profitability_ff3_factors_us_topix.ipynb` | 自前の3ファクター（市場・規模・バリュー）を作る |
